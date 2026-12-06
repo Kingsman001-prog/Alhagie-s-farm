@@ -10,7 +10,7 @@ arduino_port = None
 
 @app.route("/")
 def index():
-    return "Hello from the server"
+    return render_template("index.html")
 
 
 @app.route("/connect", methods=['POST'])
